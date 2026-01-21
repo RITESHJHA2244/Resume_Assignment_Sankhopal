@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resume {
+    background: #ffffff;
+    width: 800px;
+    max-width: 95%;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #333;
+}
+
+.header p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Section */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-size: 20px;
+    color: #444;
+    border-bottom: 2px solid #667eea;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Contact */
+.contact li {
+    list-style: none;
+    margin: 5px 0;
+    color: #555;
+}
+
+/* Education */
+.item h3 {
+    font-size: 16px;
+    color: #333;
+}
+
+.item span {
+    font-size: 14px;
+    color: #777;
+}
+
+.item p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #667eea;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Hobbies */
+.hobbies {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hobbies li {
+    list-style: none;
+    background: #f1f1f1;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
